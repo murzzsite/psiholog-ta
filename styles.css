@@ -254,6 +254,8 @@ details p { padding: 0 24px 24px; max-width: 52ch; font-size: 1.0625rem; animati
 .coupon__l { padding: 48px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; border-right: 5px dotted var(--bg); }
 .coupon__l h2 { font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.75rem); }
 .coupon__l p { font-size: 1rem; max-width: 34ch; }
+.coupon__info { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; font-size: 0.9375rem; max-width: 36ch; }
+.footer__req { display: block; margin-top: 6px; font-weight: 400; font-size: 0.875rem; color: var(--muted); }
 .coupon__r { padding: 40px 48px 40px 40px; display: flex; flex-direction: column; gap: 10px; }
 .coupon input[type="text"], .coupon input[type="tel"], .coupon select, .coupon textarea {
   width: 100%; min-height: 52px; border: 0; border-radius: 14px; background: #3A74A2; color: var(--white); padding: 14px 18px; resize: none;
